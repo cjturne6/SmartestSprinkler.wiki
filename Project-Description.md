@@ -1,6 +1,6 @@
-Capstone Project Description
-Solar-Powered Smart Backyard Irrigation System
-Advisor: Meng Wu (mwu@asu.edu)
+Capstone Project Description  
+Solar-Powered Smart Backyard Irrigation System  
+Advisor: Meng Wu (mwu@asu.edu)  
 
 The goal of this project is to design and build a hardware prototype for a smart backyard irrigation system that is powered by solar energy. This smart backyard irrigation system should be capable of adjusting its irrigation schedule and on/off status of the pump based on the real-time outdoor temperature, soil moisture, solar radiation, time of day, daily weather forecasts, changes of electricity price, etc. In addition, the smart backyard irrigation system should be able to receive user’s commands and respond to them through turning on/off the pump. It should also display the current operating and sensing statuses on a monitor.
 
